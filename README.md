@@ -4,6 +4,7 @@ A simple React + TypeScript application that integrates with the [GitHub API](ht
 to allow users to **search GitHub usernames** and view their **repositories**.
 
 ---
+#### Demo: https://fidellr.github.io/github-user-search
 
 ## ✨ Features
 
