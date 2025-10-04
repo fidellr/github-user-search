@@ -20,15 +20,4 @@ export const SearchBar = ({ value, onChange, onSearch }: Props) => (
       Search
     </Button>
   </div>
-
-  // <div>
-  //   <input
-  //     type="text"
-  //     value={value}
-  //     placeholder="Enter username"
-  //     onChange={(e) => onChange(e.target.value)}
-  //     onKeyDown={(e) => e.key === "Enter" && onSearch()}
-  //   />
-  //   <button onClick={onSearch}>Search</button>
-  // </div>
 );
