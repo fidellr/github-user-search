@@ -63,8 +63,8 @@ const UserCollapsibleItem = ({ username }: { username: string }) => {
               <div className="flex flex-row justify-between items-center">
                 <p className="font-semibold break-all">{repo.name}</p>
                 <div className="flex items-center gap-1">
-                  <Star size={14} fill="black" />
                   <p className="text-sm">{repo.stargazers_count}</p>
+                  <Star size={14} fill="black" />
                 </div>
               </div>
               {repo.description?.length > 0 && (
